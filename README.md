@@ -6,7 +6,7 @@
 
 **[Happ Monitor](https://github.com/DenisZhutaev/happ-monitor)** · macOS 13+ &nbsp; / &nbsp; [Quick start](https://github.com/DenisZhutaev/happ-monitor/blob/master/README.en.md) &nbsp; / &nbsp; [Releases](https://github.com/DenisZhutaev/happ-monitor/releases)
 
-<a href="https://github.com/DenisZhutaev/noctra"><img src="assets/nightshift.png" width="100%" alt="Noctra · Keep your MacBook awake with the lid closed. Set a timer or wait for a process to finish."></a>
+<a href="https://github.com/DenisZhutaev/noctra"><img src="assets/noctra-bat.png" width="100%" alt="Noctra · Keep your MacBook awake with the lid closed. Set a timer or wait for a process to finish."></a>
 
 **[Noctra](https://github.com/DenisZhutaev/noctra)** · macOS 14+ &nbsp; / &nbsp; [Quick start](https://github.com/DenisZhutaev/noctra#readme) &nbsp; / &nbsp; [Preview releases](https://github.com/DenisZhutaev/noctra/releases)
 
