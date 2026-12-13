@@ -10,7 +10,7 @@
 
 **[Noctra](https://github.com/DenisZhutaev/noctra)** · macOS 14+ &nbsp; / &nbsp; [Quick start](https://github.com/DenisZhutaev/noctra#readme) &nbsp; / &nbsp; [Preview releases](https://github.com/DenisZhutaev/noctra/releases)
 
-<a href="https://github.com/DenisZhutaev/english-daily"><img src="assets/english-daily-banner.png" width="100%" alt="English Daily · Learn English, one day at a time."></a>
+<a href="https://github.com/DenisZhutaev/english-daily"><img src="assets/english-daily-project-card.svg" width="100%" alt="English Daily · Learn English, one day at a time."></a>
 
 **[English Daily](https://github.com/DenisZhutaev/english-daily)** · Android app for learning English · [Download APK](https://github.com/DenisZhutaev/english-daily/releases/tag/v0.1.0-preview)
 
