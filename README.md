@@ -12,7 +12,7 @@
 
 I'm a QA engineer who writes Python. I review requirements, test user flows and APIs, and automate repeatable checks. I also build small apps to solve everyday problems.
 
-This profile brings together my test automation projects, coursework, and tools I've built. I'm currently working on **Happ Monitor**, a macOS app that shows connection status in the menu bar and helps restore connectivity.
+This profile brings together my test automation projects, coursework, and tools I've built. My macOS menu bar apps include **Happ Monitor** for connection monitoring and **Noctra** for keeping a MacBook awake with the lid closed.
 
 ## Projects
 
@@ -26,14 +26,21 @@ This profile brings together my test automation projects, coursework, and tools 
 <a href="https://github.com/DenisZhutaev/happ-monitor">View the app →</a>
 </td>
 <td width="50%" valign="top">
+<h3><a href="https://github.com/DenisZhutaev/noctra">Noctra</a></h3>
+<p><strong>macOS menu bar app</strong></p>
+<p>Keeps a MacBook awake with the lid closed while a build, download, or test run finishes. Includes timers, a battery cutoff, and session reports.</p>
+<p><code>Swift</code> <code>SwiftUI</code> <code>AppKit</code></p>
+<a href="https://github.com/DenisZhutaev/noctra">View the app →</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <h3><a href="https://github.com/DenisZhutaev/qa-auto-engineer-python-project-314">Task Manager · UI Tests</a></h3>
 <p><strong>Web UI automation</strong></p>
 <p>Tests for sign-in, users, statuses, labels, and tasks, with separate suites for smoke tests and core features.</p>
 <p><code>Python</code> <code>pytest</code> <code>Selenium</code></p>
 <a href="https://github.com/DenisZhutaev/qa-auto-engineer-python-project-314">Explore the tests →</a>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/DenisZhutaev/Final_work_skillfactory_QA">Sign-in Testing</a></h3>
 <p><strong>QA coursework project</strong></p>
@@ -41,7 +48,9 @@ This profile brings together my test automation projects, coursework, and tools 
 <p><code>Python</code> <code>pytest</code> <code>Selenium</code></p>
 <a href="https://github.com/DenisZhutaev/Final_work_skillfactory_QA">Explore the project →</a>
 </td>
-<td width="50%" valign="top">
+</tr>
+<tr>
+<td colspan="2" valign="top">
 <h3>More Projects</h3>
 <p>Python experiments, Telegram bots, and coursework.</p>
 <p><a href="https://github.com/DenisZhutaev/Telegram_currency_converter_bot">Currency converter</a><br>
