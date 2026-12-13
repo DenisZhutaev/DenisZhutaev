@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="268" viewBox="0 0 1200 268" role="img" aria-labelledby="title description">
+  <title id="title">English Daily</title>
+  <desc id="description">Project 03, language learning. Practice English and build your own vocabulary.</desc>
+  <rect width="1200" height="268" rx="22" fill="#a9d8ef"/>
+  <g fill="#191a1d">
+    <text x="42" y="54" font-family="'Courier New',monospace" font-size="22" font-weight="700" letter-spacing="3">03   /   LANGUAGE LEARNING</text>
+    <text x="36" y="148" font-family="Impact,'Arial Black','Arial Narrow',sans-serif" font-size="84" font-weight="900" letter-spacing="-2">English Daily</text>
+    <g font-family="Arial,sans-serif" font-size="28" font-weight="700" letter-spacing="-.5">
+      <text x="43" y="201">Practice English a little every day.</text>
+      <text x="43" y="235">Build a vocabulary of your own.</text>
+    </g>
+  </g>
+  <g stroke="#191a1d" stroke-width="4" stroke-linejoin="round">
+    <circle cx="927" cy="134" r="104" fill="#f2bc62"/>
+    <path d="M804 84 Q877 64 927 106 Q977 64 1050 84 L1059 190 Q982 177 927 215 Q872 177 795 190Z" fill="#242c3a"/>
+    <path d="M805 76 Q871 60 927 100 Q983 60 1049 76 L1052 176 Q987 165 927 204 Q867 165 802 176Z" fill="#fff5df"/>
+    <path d="M927 101V203" fill="none"/>
+    <path d="M750 29 Q751 49 770 52 Q751 55 749 74 Q748 55 730 52 Q747 49 750 29ZM1094 163 Q1096 190 1122 193 Q1097 196 1094 222 Q1092 196 1066 193 Q1092 190 1094 163Z" fill="#fff5df" stroke-width="2.5"/>
+  </g>
+  <g fill="#191a1d" font-family="'Arial Black',Arial,sans-serif" font-size="62" font-weight="900" text-anchor="middle">
+    <text x="865" y="153" transform="rotate(-8 865 134)">A</text>
+    <text x="988" y="153" transform="rotate(8 988 134)">Z</text>
+  </g>
+  <circle cx="1125" cy="68" r="35" fill="#191a1d"/>
+  <path d="M1111 82l27-27m-24 0h24v24" fill="none" stroke="#fffaf0" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
