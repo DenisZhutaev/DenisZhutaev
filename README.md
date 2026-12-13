@@ -10,6 +10,10 @@
 
 **[Noctra](https://github.com/DenisZhutaev/noctra)** · macOS 14+ &nbsp; / &nbsp; [Quick start](https://github.com/DenisZhutaev/noctra#readme) &nbsp; / &nbsp; [Preview releases](https://github.com/DenisZhutaev/noctra/releases)
 
+<a href="https://github.com/DenisZhutaev/english-daily"><img src="https://raw.githubusercontent.com/DenisZhutaev/english-daily/master/english-daily-icon.png" width="160" alt="English Daily app icon"></a>
+
+**[English Daily](https://github.com/DenisZhutaev/english-daily)** · Android app for learning English · [Download APK](https://github.com/DenisZhutaev/english-daily/releases/tag/v0.1.0-preview)
+
 ## How I test
 
 **What happens if the connection drops just after you tap Submit?** I compare the screen with the network trace, check whether the server saved the request, and try again to see if the app creates a duplicate. I use Proxyman and Postman to investigate, then pytest and Playwright to automate repeatable checks.
